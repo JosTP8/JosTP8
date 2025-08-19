@@ -1,10 +1,10 @@
-👋 ¡Hola! Soy Josué Téllez
+# 👋 ¡Hola! Soy Josué Téllez
 
-🎯 Data Analyst con background en producción audiovisual.
-💻 Me apasiona transformar datos en información clara para la toma de decisiones estratégicas, usando herramientas como Python, SQL, Tableau y Power BI.
-📊 Interesado en Business Intelligence, automatización y storytelling con datos.
+### 🎯 Data Analyst con background en producción audiovisual.
+### 💻 Me apasiona transformar datos en información clara para la toma de decisiones estratégicas, usando herramientas como Python, SQL, Tableau y Power BI.
+### 📊 Interesado en Business Intelligence, automatización y storytelling con datos.
 
-🔧 Tecnologías y herramientas
+#### 🔧 Tecnologías y herramientas
 
 Lenguajes y librerías: Python (pandas, NumPy, Matplotlib, Seaborn, Plotly, scikit-learn)
 
@@ -16,7 +16,7 @@ Herramientas: Jupyter Notebook, GitHub, Render
 
 Extras: Producción audiovisual (Adobe Premiere Pro, After Effects, DaVinci Resolve)
 
-📂 Proyectos destacados
+#### 📂 Proyectos destacados
 
 Aquí encontrarás algunos de mis proyectos más relevantes desarrollados en el bootcamp de TripleTen:
 
@@ -38,9 +38,9 @@ App en Streamlit para explorar y filtrar dataset de videojuegos con visualizacio
 
 Tecnologías: Python, Plotly, Streamlit.
 
-📫 Conecta conmigo
+#### 📫 Conecta conmigo
 
-LinkedIn: www.linkedin.com/in/josué-martín-téllez-péres-13986518a
+LinkedIn: www.linkedin.com/in/josué-téllez
 
 Email: josue.teller@gmail.com
 
